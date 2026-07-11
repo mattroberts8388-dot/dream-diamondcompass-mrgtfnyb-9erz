@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:compass" },
+    { "item": "minecraft:emerald" }
+  ],
+  "result": {
+    "item": "diamondcompass:diamond_compass",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "item.diamondcompass.diamond_compass": "Diamond Compass",
+  "item.diamondcompass.diamond_compass.tooltip": "Right-click to locate the nearest diamond ore within 50 blocks.",
+  "message.diamondcompass.found": "Nearest diamond ore: %s, %s, %s (%s blocks away)",
+  "message.diamondcompass.not_found": "No diamond ore found within 50 blocks."
+}

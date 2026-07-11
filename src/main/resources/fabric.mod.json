@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "diamondcompass",
+  "version": "${version}",
+  "name": "Diamond Compass",
+  "description": "A magic compass crafted from a compass and emerald that points to the nearest diamond ore within 50 blocks when right-clicked.",
+  "authors": ["DiamondCompass"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.diamondcompass.DiamondCompassMod"],
+    "client": ["com.diamondcompass.DiamondCompassModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
